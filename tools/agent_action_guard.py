@@ -69,7 +69,7 @@ def evaluate_action(document: dict[str, Any]) -> dict[str, Any]:
         raise InputError("agent_id must be a non-empty string")
     if not isinstance(tool_name, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_.-]{0,79}", tool_name):
         raise InputError("tool_name must be a simple tool identifier (1-80 characters)")
-    if action_class not in {"read_only", "state_changing", "credential_access"}:
+    if not isinstance(action_class, str) or action_class not in {"read_only", "state_changing", "credential_access"}:
         raise InputError("action_class must be read_only, state_changing, or credential_access")
     if not isinstance(user_authorized, bool):
         raise InputError("user_authorized must be a boolean")
