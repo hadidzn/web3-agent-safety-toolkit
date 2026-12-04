@@ -1,6 +1,6 @@
 import unittest
 
-from approval_guard import InputError, decode_approve, evaluate
+from tools.approval_guard import InputError, decode_approve, evaluate
 
 
 TOKEN = "0x1111111111111111111111111111111111111111"
