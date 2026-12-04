@@ -29,6 +29,7 @@ The goal is to make practical safety checks understandable and repeatable for de
 - [Transaction Safety Checklist](docs/transaction-safety-checklist.md)
 - [Smart Contract Review Checklist](docs/smart-contract-review-checklist.md)
 - [Security Review Template](examples/transaction-review-template.md)
+- [Case Study 01: Blocking an Unlimited Token Approval](case-studies/01-unlimited-token-approval.md)
 - [Glossary](docs/glossary.md)
 - [Learning Roadmap](docs/learning-roadmap.md)
 - [Contributing](CONTRIBUTING.md)
