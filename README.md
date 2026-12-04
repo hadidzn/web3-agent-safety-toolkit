@@ -32,6 +32,7 @@ The goal is to make practical safety checks understandable and repeatable for de
 - [Case Study 01: Blocking an Unlimited Token Approval](case-studies/01-unlimited-token-approval.md)
 - [Approval Guard: Offline Prototype](docs/approval-guard.md)
 - [ERC-20 Guard: transfer, approve, transferFrom](docs/erc20-guard.md)
+- [ERC-20 Risk Report: deterministic findings and priorities](docs/risk-report.md)
 - [Glossary](docs/glossary.md)
 - [Learning Roadmap](docs/learning-roadmap.md)
 - [Contributing](CONTRIBUTING.md)
