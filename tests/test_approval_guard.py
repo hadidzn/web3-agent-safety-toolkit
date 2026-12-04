@@ -52,6 +52,11 @@ class PolicyTests(unittest.TestCase):
         self.assertEqual(result["status"], "REVIEW")
         self.assertIn("ALLOWANCE_EXCEEDS_INTENDED_AMOUNT", result["findings"])
 
+    def test_allowance_below_intended_amount_requires_review(self):
+        result = evaluate(document(amount=99))
+        self.assertEqual(result["status"], "REVIEW")
+        self.assertIn("ALLOWANCE_BELOW_INTENDED_AMOUNT", result["findings"])
+
     def test_spender_mismatch_blocks(self):
         result = evaluate(document(calldata=calldata(OTHER, 100)))
         self.assertEqual(result["status"], "BLOCK")
