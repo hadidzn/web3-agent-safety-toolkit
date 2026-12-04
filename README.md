@@ -33,6 +33,7 @@ The goal is to make practical safety checks understandable and repeatable for de
 - [Approval Guard: Offline Prototype](docs/approval-guard.md)
 - [ERC-20 Guard: transfer, approve, transferFrom](docs/erc20-guard.md)
 - [ERC-20 Risk Report: deterministic findings and priorities](docs/risk-report.md)
+- [AI Agent Action Guard: offline tool-call preflight](docs/agent-action-guard.md)
 - [Glossary](docs/glossary.md)
 - [Learning Roadmap](docs/learning-roadmap.md)
 - [Contributing](CONTRIBUTING.md)
@@ -54,6 +55,18 @@ python -m unittest discover -s tests -v
 ```
 
 The prototype never signs or broadcasts transactions. Its result is not an on-chain verification or a safety guarantee.
+
+
+## AI agent action preflight
+
+The repository also includes an offline policy checker for proposed agent tool calls:
+
+```bash
+python tools/agent_action_guard.py examples/agent-read-only-action.json
+python tools/agent_action_guard.py examples/agent-state-changing-action.json
+```
+
+It distinguishes allowlisted read-only actions from state-changing actions that require human approval, and blocks credential-access proposals or suspected secret fields. It is a demonstration, not a runtime execution gateway; it never runs tools or signs transactions.
 
 ## Suggested workflow
 
