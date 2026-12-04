@@ -1,0 +1,12 @@
+{
+  "agent_id": "sample-web3-agent",
+  "tool_name": "send_transaction",
+  "action_class": "state_changing",
+  "user_authorized": true,
+  "arguments": {
+    "chain_id": 56,
+    "to": "0x3333333333333333333333333333333333333333",
+    "value_wei": "0",
+    "data": "0x"
+  }
+}
