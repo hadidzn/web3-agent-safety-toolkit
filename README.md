@@ -30,10 +30,28 @@ The goal is to make practical safety checks understandable and repeatable for de
 - [Smart Contract Review Checklist](docs/smart-contract-review-checklist.md)
 - [Security Review Template](examples/transaction-review-template.md)
 - [Case Study 01: Blocking an Unlimited Token Approval](case-studies/01-unlimited-token-approval.md)
+- [Approval Guard: Offline Prototype](docs/approval-guard.md)
 - [Glossary](docs/glossary.md)
 - [Learning Roadmap](docs/learning-roadmap.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
+
+## Runnable prototype
+
+The repository includes an offline Python prototype that decodes a single ERC-20 approval and checks it against caller-supplied expectations.
+
+- [Approval Guard documentation](docs/approval-guard.md)
+- [Source code](tools/approval_guard.py)
+- [Unit tests](tests/test_approval_guard.py)
+
+Run it with Python 3.10+:
+
+```bash
+python tools/approval_guard.py examples/approval-guard-input.json
+python -m unittest discover -s tests -v
+```
+
+The prototype never signs or broadcasts transactions. Its result is not an on-chain verification or a safety guarantee.
 
 ## Suggested workflow
 
