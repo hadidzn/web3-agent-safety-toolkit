@@ -86,6 +86,8 @@ def evaluate(document: dict[str, Any]) -> dict[str, Any]:
         findings.append("ZERO_ALLOWANCE")
     if allowance > intended_amount:
         findings.append("ALLOWANCE_EXCEEDS_INTENDED_AMOUNT")
+    elif 0 < allowance < intended_amount:
+        findings.append("ALLOWANCE_BELOW_INTENDED_AMOUNT")
 
     # Any mismatch blocks. A bounded, matching allowance is only ready for
     # a separate human approval step; it is never permission to sign here.
