@@ -9,7 +9,7 @@ A small Python command-line tool that decodes a single ERC-20 `approve(address,u
 - Compares chain ID, token address, spender address, and allowance against explicit expected values.
 - Returns one of three outcomes:
   - `BLOCK` for chain, token, or spender mismatches.
-  - `REVIEW` for zero or excessive allowance.
+  - `REVIEW` for zero, below-intended, or excessive allowance.
   - `READY_FOR_HUMAN_APPROVAL` for a matching bounded allowance.
 
 **The tool never signs or broadcasts.** Even the ready status only means this limited offline policy check passed. It does not grant permission to execute a transaction.
